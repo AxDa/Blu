@@ -33620,5 +33620,23 @@
   "cluster": "signal", 
   "size": 3197054,
   "type": "mp3"
+},
+{
+    "title": "1_kait_borsay_president_trump_gadi_eisenenkot_1900_22122026_v_01.mp3",
+    "url": "https://axda.github.io/1_kait_borsay_president_trump_gadi_eisenenkot_1900_22122026_v_01.mp3",
+    "thumbnail": "https://axda.github.io/Thea/waveform_thumbnails/1_kait_borsay_president_trump_gadi_eisenenkot_1900_22122026_v_01.png",
+    "tags": [
+      "Times",
+      "Kait_Borsay",
+      "President_Trump",
+      "Gadi_Eisenenkot",
+      "22122026",
+      "blu_index_entries_Pc16.json"
+    ],
+    "date": "2026-12-22",
+    "motif": "Tour",
+    "cluster": "signal",
+    "size": 1549626,
+    "type": "mp3"
 }
 ]
